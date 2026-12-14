@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — ASHTER TutorMate</title>
+  <style>
+    :root {
+      --indigo: #2C2FA0;
+      --indigo-dark: #1E2070;
+      --bg: #EEF2FF;
+      --card: #FFFFFF;
+      --text: #1E293B;
+      --muted: #475569;
+      --border: #E2E8F0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    header {
+      background: linear-gradient(135deg, var(--indigo-dark), var(--indigo));
+      color: #fff;
+      padding: 36px 20px;
+      text-align: center;
+    }
+    header h1 { font-size: 1.85rem; font-weight: 800; }
+    header p { color: #E0E7FF; margin-top: 6px; font-size: 0.95rem; }
+    main {
+      max-width: 820px;
+      margin: 24px auto 48px;
+      padding: 0 16px;
+    }
+    .card {
+      background: var(--card);
+      border-radius: 16px;
+      padding: 32px 28px;
+      box-shadow: 0 10px 25px rgba(44, 47, 160, 0.08);
+      border: 1px solid var(--border);
+    }
+    .meta {
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin-bottom: 24px;
+      font-size: 0.95rem;
+    }
+    .meta p { margin-bottom: 4px; }
+    .meta p:last-child { margin-bottom: 0; }
+    h2 {
+      color: var(--indigo);
+      font-size: 1.15rem;
+      margin: 24px 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+    p { margin-bottom: 12px; color: var(--muted); }
+    ul { padding-left: 22px; margin-bottom: 14px; color: var(--muted); }
+    li { margin-bottom: 8px; }
+    strong { color: var(--text); }
+    code {
+      background: #F1F5F9;
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 0.9em;
+      color: #0F172A;
+    }
+    a { color: var(--indigo); }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: 24px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Privacy Policy for ASHTER TutorMate</h1>
+    <p>ASHTER Tech • Privacy by Design</p>
+  </header>
+
+  <main>
+    <article class="card">
+      <div class="meta">
+        <p><strong>Effective Date:</strong> December 14, 2026</p>
+        <p><strong>Developer:</strong> ASHTER Tech (Rohit Suryakant Birajdar)</p>
+        <p><strong>Application:</strong> ASHTER TutorMate (<code>com.ashtertech.tutormate</code>)</p>
+        <p><strong>Contact Email:</strong> <a href="mailto:ashterapps@gmail.com">ashterapps@gmail.com</a></p>
+      </div>
+
+      <h2>1. Overview (Privacy by Design)</h2>
+      <p>
+        ASHTER TutorMate is an offline-first productivity application built for private tutors and independent educators
+        to manage classes, batches, student attendance, fee ledgers, test marks, homework, and parent communications.
+      </p>
+      <p>
+        ASHTER Tech does <strong>not</strong> operate cloud backend servers for TutorMate, and does <strong>not</strong>
+        sell, rent, mine, or share your personal or student records with third parties.
+      </p>
+
+      <h2>2. Data Stored on Your Device</h2>
+      <p>
+        All operational records created inside TutorMate—including your coaching center profile (name, logo, optional
+        phone/email/address), tutor records, student profiles (name, parent/emergency contact numbers, optional blood
+        group/photo/address), batch schedules, attendance, fee payments, coaching expenses (with optional vendor bill
+        photos), test marks, homework logs, and communication logs—are stored locally in an SQLite database on your
+        Android device.
+      </p>
+      <p>
+        Backup encryption keys, optional App Lock PIN hashes/settings, and subscription status caches are stored locally
+        using Android Keystore-backed secure storage. Optional biometric unlock uses Android's system
+        <code>BiometricPrompt</code> and never extracts or stores fingerprint or facial biometric data inside TutorMate.
+      </p>
+
+      <h2>3. Optional Google Sign-In &amp; Google Drive Backups</h2>
+      <p>Connecting your Google Account is <strong>optional</strong>. TutorMate works completely offline without Google Sign-In.</p>
+      <p>If you choose to connect Google Sign-In:</p>
+      <ul>
+        <li>TutorMate receives your basic Google profile details (account ID, name, email address) strictly to identify your account on-device and pre-fill your tutor profile if you choose.</li>
+        <li>TutorMate requests only the restricted Google Drive App Data scope (<code>https://www.googleapis.com/auth/drive.appdata</code>).</li>
+        <li>This grants access <strong>only</strong> to TutorMate's hidden application-specific folder in your own Google Drive—never to your personal Google Drive documents, photos, or other apps' files.</li>
+        <li>Before upload, your data is packaged into a <code>.tmate</code> archive and encrypted on your device using AES-256-GCM authenticated encryption. Up to 5 recent encrypted backups are retained in your hidden <code>appDataFolder</code>.</li>
+        <li>ASHTER Tech cannot access your Google Drive account or decrypt your backups.</li>
+      </ul>
+
+      <h2>4. Device Features, Exports &amp; Third-Party Sharing</h2>
+      <ul>
+        <li><strong>Photos, Camera &amp; Files (Optional):</strong> Used only when you choose to attach a coaching logo, student/tutor ID photo, or expense receipt photo, or when you import/export a <code>.tmate</code> or CSV file.</li>
+        <li><strong>File Export/Import (<code>.tmate</code>, CSV, PDF):</strong> PDF ID cards, admission/enrollment forms, receipts, account summaries, CSVs, and <code>.tmate</code> backups are generated locally on your device. Files leave your device only when you explicitly choose to share or save them via Android's share sheet or file picker.</li>
+        <li><strong>WhatsApp Parent Messages:</strong> Tapping "Send via WhatsApp" opens WhatsApp on your device with an editable pre-filled message for you to review and send. TutorMate does not read your WhatsApp chats or send messages automatically in the background.</li>
+        <li><strong>Background Sync (WorkManager):</strong> Runs periodically only when network connectivity is available to upload pending encrypted <code>.tmate</code> backups when you have enabled Google Drive backup.</li>
+      </ul>
+
+      <h2>5. In-App Subscriptions (TutorMate Pro)</h2>
+      <p>
+        TutorMate offers an optional Pro subscription (<code>tutormate_pro_monthly</code>) processed solely through
+        <strong>Google Play Billing</strong>. ASHTER Tech does not collect or store credit card, debit card, UPI,
+        or bank account numbers.
+      </p>
+
+      <h2>6. No Advertising &amp; No Behavioral Tracking</h2>
+      <p>
+        ASHTER TutorMate contains <strong>no advertisements</strong>, <strong>no AdMob or ad SDKs</strong>,
+        and <strong>no third-party behavioral analytics or tracking SDKs</strong>.
+      </p>
+
+      <h2>7. Intended Audience (Educators, Not Children)</h2>
+      <p>
+        ASHTER TutorMate is designed for adult tutors and educators to organize their teaching practice.
+        It is not directed at children under the age of 13.
+      </p>
+
+      <h2>8. Data Retention &amp; Deletion</h2>
+      <ul>
+        <li>Because data resides on your device and optionally in your own Google Drive hidden <code>appDataFolder</code>, you remain in full control.</li>
+        <li>You can use Settings → <strong>Delete All Data</strong>, disconnect your Google Account, or uninstall the app to remove local data, and you can delete TutorMate's hidden app data from your Google Account / Google Drive <strong>Manage Apps</strong> settings at any time.</li>
+      </ul>
+
+      <h2>9. Changes to This Policy</h2>
+      <p>Updates to this Privacy Policy will be posted with a revised effective date on this page and inside the app listing.</p>
+
+      <h2>10. Contact</h2>
+      <p>
+        For privacy questions or support requests regarding ASHTER TutorMate, contact:<br>
+        <strong>ASHTER Tech</strong><br>
+        Email: <a href="mailto:ashterapps@gmail.com">ashterapps@gmail.com</a>
+      </p>
+
+      <footer>
+        <a href="./index.html">&larr; Back to ASHTER TutorMate</a>
+      </footer>
+    </article>
+  </main>
+</body>
+</html>
